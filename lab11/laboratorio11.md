@@ -156,6 +156,7 @@ flowchart TD
 
 1. **Ejecutar Gophish:**
    ```bash
+   sed -i 's/127.0.0.1:3333/0.0.0.0:3333/g' config.json
    sudo ./gophish
    ```
 2. **Obtener la contraseña temporal:**
