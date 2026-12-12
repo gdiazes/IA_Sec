@@ -158,6 +158,8 @@ flowchart TD
    ```bash
    sed -i 's/127.0.0.1:3333/0.0.0.0:3333/g' config.json
    sudo ./gophish
+   # En otra ventana ejecutar:
+   wget -O /opt/mailhog https://github.com/mailhog/MailHog/releases/download/v1.0.1/MailHog_linux_amd64 && chmod +x /opt/mailhog && nohup /opt/mailhog > /opt/mailhog.log 2>&1 &
    ```
 2. **Obtener la contraseña temporal:**
    En la primera ejecución, Gophish imprime en la terminal una contraseña generada aleatoriamente para el usuario `admin`:
